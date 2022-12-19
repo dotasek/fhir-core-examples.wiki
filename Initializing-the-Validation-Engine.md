@@ -9,5 +9,5 @@ There are several parts to this initialization:
 3. **Loading R5 extensions**. Version R5 is the base version of FHIR used for validation, and requires a number of default extensions to be loaded in order to work correctly. These are managed using the dedicated [R5ExtensionsLoader](https://github.com/hapifhir/org.hl7.fhir.core/blob/master/org.hl7.fhir.r5/src/main/java/org/hl7/fhir/r5/conformance/R5ExtensionsLoader.java).
 4. **Instantiating an IG loader and loading necessary IGs**. The Validator can load multiple IGs for use in validation using the [IGLoader](https://github.com/hapifhir/org.hl7.fhir.core/blob/master/org.hl7.fhir.validation/src/main/java/org/hl7/fhir/validation/IgLoader.java). One default IG, `hl7.terminology` is required in order to work correctly. All other IGs desired for validations should be added after this. See [Validating against an Implementation Guide](https://confluence.hl7.org/display/FHIR/Using+the+FHIR+Validator#UsingtheFHIRValidator-Validatingagainstanimplementationguide).
 
-Once the ValidationEngine is instantiated, you can validate resources using it by following the steps in [Validating Resources](FIXME)
+Once the ValidationEngine is instantiated, you can validate resources using it by following the steps in [[Validating Resources]]
 
