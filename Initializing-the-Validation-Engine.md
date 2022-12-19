@@ -1,6 +1,6 @@
 The first step in validating a resource programatically is to initialize the ValidationEngine.
 
-You can see how this is done by following the code in [this example](FIXME), which loads the same IGs and extensions as the FHIR Validator would when no additional params are used (see [Running the Validator](https://confluence.hl7.org/display/FHIR/Using+the+FHIR+Validator#UsingtheFHIRValidator-Runningthevalidator)). These IGs and extensions will be referred to as default IGs and extensions below. Other initializations of the ValidationEngine are possible, but are outside of the scope of this example.
+You can see how this is done by following the code in [this example](../src/main/java/org/hl7/fhir/examples/validation/ValidationEngineInitialization.java), which loads the same IGs and extensions as the FHIR Validator would when no additional params are used (see [Running the Validator](https://confluence.hl7.org/display/FHIR/Using+the+FHIR+Validator#UsingtheFHIRValidator-Runningthevalidator)). These IGs and extensions will be referred to as default IGs and extensions below. Other initializations of the ValidationEngine are possible, but are outside of the scope of this example.
 
 There are several parts to this initialization:
 
